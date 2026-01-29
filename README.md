@@ -41,6 +41,7 @@ Users can upload resume files (PDF/DOCX), parse relevant details, and manage res
 
 ## Folder Structure
 
+```text
 resume-parser/
 ├── app/
 │   ├── page.tsx
@@ -58,6 +59,9 @@ resume-parser/
 ├── .env.local
 ├── package.json
 └── README.md
+
+
+
 
 ---
 
@@ -131,3 +135,4 @@ http://localhost:3000
 ## License
 
 This project is intended for learning, demo, and assessment purposes only.
+
